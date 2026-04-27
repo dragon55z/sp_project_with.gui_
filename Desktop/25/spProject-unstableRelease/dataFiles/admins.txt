@@ -1,0 +1,2 @@
+A001|admin1|hashed_admin123|
+A002|admin2|hashed_admin456|

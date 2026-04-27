@@ -1,0 +1,8 @@
+T005|afdg|gag|1|agfg|30.0|1|
+T006|adsghsf|hafs|1|hasfh|30.0|2|
+T007|atef|ain shams|5|hacker|29.0|3|
+T002|ByteMasters|Ain Shams University|4|AI Healthcare Assistant|25.0|4|
+T001|Experimental team name|cairo|5|code horses|24.0|5|
+T003|CodeStorm|Alexandria University|6|Cloud-Based LMS|24.0|6|
+T004|codeHorses|AInShams|7|codeHorses 2|23.0|7|
+T008|hs|sh|1|sh|15.0|8|
